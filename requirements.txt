@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+xgboost
+shap
+fastapi
+uvicorn
+evidently
+grafana-api
+mlflow
+optuna
+imbalanced-learn  # For SMOTE if needed
