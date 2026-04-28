@@ -33,6 +33,14 @@ def preprocess_data(df):
 
     return df
 
+def load_processed_data(filepath='data/processed_loan_data.csv'):
+    if not os.path.exists(filepath):
+        raise FileNotFoundError(f"Processed dataset not found at {filepath}. Run phase1_exploration.ipynb first.")
+    df = pd.read_csv(filepath)
+    X = df.drop('loan_status', axis=1)
+    y = df['loan_status']
+    return X, y
+
 if __name__ == "__main__":
     df = load_data()
     print("Data shape:", df.shape)
